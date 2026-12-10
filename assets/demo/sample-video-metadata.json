@@ -1,0 +1,18 @@
+{
+  "file": "assets/demo/story_CM_17.mp4",
+  "mapped_cat_id": "CM_17",
+  "container": "MP4",
+  "video": {
+    "codec": "H.264",
+    "width": 1080,
+    "height": 1080
+  },
+  "audio": {
+    "codec": "AAC",
+    "sample_rate_hz": 48000,
+    "channels": 2
+  },
+  "duration_seconds": 4.316,
+  "size_bytes": 399258,
+  "purpose": "真实ChoCho播放链路测试素材；不得复制映射给其他猫咪。"
+}
